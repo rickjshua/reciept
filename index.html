@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Receipt Demo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="receipt">
+
+        <header class="receipt-header">
+            <h2>Payment Successful</h2>
+
+            <div class="logo" aria-label="maya">
+    <svg viewBox="0 0 254 78" role="img" aria-hidden="true">
+        <path fill="#19b963" fill-rule="evenodd" d="
+            M 2 54 L 2 27 C 2 15.2 10.5 8 22.5 8 C 31.8 8 38.5 11.8 42 17.2 C 45.5 11.8 52.2 8 61.5 8 C 73.5 8 82 15.2 82 27 L 82 54 L 70.5 54 L 70.5 27.5 C 70.5 22.2 66.5 19.2 60.5 19.2 C 54.2 19.2 47.75 22.8 47.75 28.5 L 47.75 54 L 36.25 54 L 36.25 28.5 C 36.25 22.8 29.8 19.2 23.5 19.2 C 17.5 19.2 13.5 22.2 13.5 27.5 L 13.5 54 Z
+            M 127.5 8 L 139 8 L 139 54 L 127.5 54 L 127.5 49.8 C 124.2 52.5 119.8 54 114.8 54 C 102.2 54 92 43.8 92 31 C 92 18.2 102.2 8 114.8 8 C 119.8 8 124.2 9.5 127.5 12.2 Z
+            M 115.2 19.4 C 121.7 19.4 127 24.6 127 31 C 127 37.4 121.7 42.6 115.2 42.6 C 108.7 42.6 103.4 37.4 103.4 31 C 103.4 24.6 108.7 19.4 115.2 19.4 Z
+            M 149 8 L 160.5 8 L 160.5 32.5 C 160.5 38.8 165.2 42.8 171.5 42.8 C 177.8 42.8 183.5 38.8 183.5 32.2 L 183.5 8 L 195 8 L 195 54.5 C 195 66.8 186.8 74 173.5 74 L 162.5 74 L 162.5 62.6 L 172.8 62.6 C 179.8 62.6 183.5 59.2 183.5 53.2 L 183.5 49.5 C 180.2 52.5 175.5 54 170 54 C 157.5 54 149 45.5 149 33 Z
+            M 240.5 8 L 252 8 L 252 54 L 240.5 54 L 240.5 49.8 C 237.2 52.5 232.8 54 227.8 54 C 215.2 54 205 43.8 205 31 C 205 18.2 215.2 8 227.8 8 C 232.8 8 237.2 9.5 240.5 12.2 Z
+            M 228.2 19.4 C 234.7 19.4 240 24.6 240 31 C 240 37.4 234.7 42.6 228.2 42.6 C 221.7 42.6 216.4 37.4 216.4 31 C 216.4 24.6 221.7 19.4 228.2 19.4 Z
+        "/>
+    </svg>
+</div>
+
+            <h1 class="amount">₱9,209.07</h1>
+            <p class="merchant">SAMPLE MERCHANT</p>
+
+            <span class="demo-label">DEMO RECEIPT</span>
+        </header>
+
+        <section class="details-card">
+            <h3>TRANSACTION DETAILS</h3>
+
+            <div class="detail-row">
+                <span>Transaction ID</span>
+                <strong class="txn-id">DEMO000000000000<br>0000000000</strong>
+            </div>
+
+            <div class="detail-row">
+                <span>Payment Date</span>
+                <strong>5 September 2026</strong>
+            </div>
+
+<div class="detail-row">
+    <span>Payment Method</span>
+    <strong class="method">
+        <img src="qrph/qrpg.png" alt="QR Ph" class="qrph-img">
+        09000000000
+    </strong>
+</div>
+        </section>
+
+        <section class="details-card">
+            <h3>PAYMENT DETAILS</h3>
+
+            <div class="detail-row">
+                <span>Total Amount Paid</span>
+                <strong>₱9,209.07</strong>
+            </div>
+        </section>
+
+        <footer>SAMPLE TRANSACTION ONLY</footer>
+
+    </main>
+
+</body>
+</html>

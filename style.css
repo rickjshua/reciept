@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", Arial, Helvetica, sans-serif;
+    background: #f7f8fa;
+    color: #1f2328;
+    -webkit-font-smoothing: antialiased;
+}
+
+.receipt {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 48px 20px 40px;
+}
+
+/* ---------- Header ---------- */
+.receipt-header {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.receipt-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2328;
+    margin-bottom: 34px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.logo svg {
+    width: 215px;
+    height: auto;
+    display: block;
+}
+
+.amount {
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: -0.8px;
+    line-height: 1.15;
+    color: #1f2328;
+    margin-bottom: 8px;
+}
+
+.merchant {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    color: #6c757d;
+    text-transform: uppercase;
+}
+
+.demo-label {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: #fff1d6;
+    color: #895900;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* ---------- Cards ---------- */
+.details-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px 20px 6px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+}
+
+.details-card h3 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    word-spacing: 3px;
+    color: #1f2328;
+    margin-bottom: 6px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 2px;
+    border-bottom: 1px solid #f0f2f5;
+    font-size: clamp(13px, 3.6vw, 14.5px);
+    word-spacing: 1.5px;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row > span {
+    color: #7b858f;
+    font-weight: 400;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.detail-row strong {
+    font-weight: 500;
+    color: #1f2328;
+    text-align: right;
+}
+
+.txn-id {
+    line-height: 1.35;
+    white-space: nowrap;
+}
+
+.method {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.qrph-img {
+    height: 16px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+footer {
+    text-align: center;
+    color: #9aa2ac;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 28px;
+}
+
+/* ---------- Small phones ---------- */
+@media (max-width: 360px) {
+    .receipt {
+        padding: 40px 14px 32px;
+    }
+
+    .amount {
+        font-size: 32px;
+    }
+
+    .details-card {
+        padding: 18px 14px 4px;
+    }
+
+    .detail-row {
+        padding: 14px 0;
+    }
+}
